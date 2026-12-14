@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@300;400;500;600;700;800&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Oxanium', cursive;
+}
+
+body{
+    text-align: center;
+    background-image: url(../images/images.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    min-height: 100vh;
+}
+
+main{
+    display:inline-block ;
+    margin: 3%;
+    padding: 15px;
+    position: relative;
+}
+
+.pokedex{
+    width: 100%;
+    max-width: 425px;
+}
+
+.poke_img{
+    position: absolute;
+    bottom: 55%;
+    left: 50%;
+    transform: translate(-63%, 20%);
+    min-height: 20%;
+}
+
+.poke_dados{
+    position: absolute;
+    top: 54%;
+    right: 27%;
+    font-weight: 800;
+
+    color: #FFCB05;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: #000;
+
+    /*  font-size: clamp(Mínimo, Desejável, Máximo);*/
+    font-size: clamp(8px, 5vw, 30px);
+
+}
+
+.poke_nome{
+    text-transform: capitalize;
+}
+
+.ipt_busca{
+    position: absolute;
+
+    background-color: #1F6297   ;
+
+    top: 65%;
+    right: 22%;
+    width: 65%;
+    height: 8%;
+
+    font-size: 130%;
+    font-weight: 800;
+    color: white;
+    padding: 4%;
+
+    border: 2px solid #FFCB05;
+    border-radius: 10px;
+}
+
+.ipt_busca::placeholder{
+    color: white
+
+}
+
+
+.botoes{
+    position: absolute; 
+    bottom: 10%;
+
+    background-color: #1F6297     ;
+
+    font-size: 130%;
+    font-weight: 800;
+    color: white;
+    padding: 4%;
+
+    border: 2px solid #FFCB05;
+    border-radius: 10px;
+
+    box-shadow: -2px 3px 0 #222, 4px 6px #000;
+
+}
+
+.botoes:active{
+    box-shadow: inset -4px 4px 0 #222;
+
+}
+
+.btn_ant{
+    left: 15%;
+    width: 25%;
+}
+
+.btn_next{
+    right: 25%;
+    width: 25%;
+
+}
