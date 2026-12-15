@@ -38,6 +38,14 @@ main{
     min-height: 20%;
 }
 
+.pokebola_procura{
+    width: 40%;
+    height: 40%;
+    min-height: 0;
+
+    transform: translate(-65%, 40%);
+}
+
 .poke_dados{
     position: absolute;
     top: 54%;
