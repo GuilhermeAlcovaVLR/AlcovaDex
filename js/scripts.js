@@ -26,9 +26,8 @@ const renderPokemon = async (pokemon) => {
     pokemonId.innerHTML = '';
 
     const data = await fetchPokemon(pokemon);
-
-        pokemonImage.classList.remove('pokebola_procura')
-
+    pokemonImage.src = ''
+    pokemonImage.classList.remove('pokebola_procura')
 
     if(data){
     pokemonName.innerHTML = data.name;
