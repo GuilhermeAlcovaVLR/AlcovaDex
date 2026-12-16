@@ -21,8 +21,9 @@ const fetchPokemon = async (pokemon) => {
 
 const renderPokemon = async (pokemon) => {
     pokemonName.innerHTML = 'Procurando';
-    pokemonImage.src = './images/gifPoket.gif';    
     pokemonImage.classList.add('pokebola_procura')
+    pokemonImage.src = './images/gifPoket.gif';    
+    pokemonId.innerHTML = '';
 
     const data = await fetchPokemon(pokemon);
 
