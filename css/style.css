@@ -48,7 +48,7 @@ main{
 
 .poke_dados{
     position: absolute;
-    top: 54%;
+    top: 53%;
     right: 27%;
     font-weight: 800;
 
@@ -58,6 +58,23 @@ main{
 
     /*  font-size: clamp(Mínimo, Desejável, Máximo);*/
     font-size: clamp(8px, 5vw, 30px);
+
+}
+
+.poke_type{
+    position: absolute;
+    top: 58%;
+    right: 27%;
+    margin-top: 0.5%;
+
+}
+
+.poke_type2{
+    position: absolute;
+    top: 58%;
+    right: 34%;
+    margin-right: 2.5%;
+    margin-top: 0.5%;
 
 }
 
