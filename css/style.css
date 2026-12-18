@@ -63,7 +63,7 @@ main{
 
 .poke_type{
     position: absolute;
-    top: 58%;
+    top: 57.5%;
     right: 27%;
     margin-top: 0.5%;
 
@@ -71,9 +71,9 @@ main{
 
 .poke_type2{
     position: absolute;
-    top: 58%;
-    right: 34%;
-    margin-right: 2.5%;
+    top: 57.5%;
+    right: 37%;
+    margin-right: 3%;
     margin-top: 0.5%;
 
 }

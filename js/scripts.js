@@ -43,15 +43,15 @@ const renderTipo = async (tipo, tipo2) => {
     if (dados) {
         console.log(dados)
 
-        pokemonType.src = dados['sprites']['generation-v']
-        ['black-white']['name_icon'];
+        pokemonType.src = dados['sprites']['generation-vii']
+        ['sun-moon']['name_icon'];
 
         if (tipo2) {
     const dados = await fetchTipo(tipo2);
 
             pokemonType2.style.display = 'block';
-            pokemonType2.src = dados['sprites']['generation-v']
-            ['black-white']['name_icon'];
+            pokemonType2.src = dados['sprites']['generation-vii']
+            ['sun-moon']['name_icon'];
         }else{
         pokemonType2.style.display = 'none';
 
